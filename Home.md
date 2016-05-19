@@ -27,3 +27,6 @@ As an example of how the rewriting works, consider a record for an NYU item that
 
 ##### NYU branding and language changes
 All of this is done by hand so far. SCSS variables, images, stylesheet modifications [can all be found](https://github.com/NYULibraries/spatial_data_repository/tree/master/app/assets) in the repo.
+
+##### Addition of 'local constants' to refer to references
+The core GeoBlacklight application contains a [hash table of URI constants](https://github.com/geoblacklight/geoblacklight/blob/master/lib/geoblacklight/constants.rb) that allow record references to be used. Since we wanted to expand the functionality of GeoBlacklight for a couple of our use-cases, I added in an initializer that merges local URI key/value pairs (specified in the Settings yaml) into the above URI hash table. This powers the ability to directly link to a codebook or piece of documentation, as well as to do some simple item relation modeling.
