@@ -82,6 +82,7 @@ Error / Could not find table ‘users'
 @TODO: Add: Empty/Blank search to “browse” collection
 @TODO: Add: Leaflet fullscreen toggle
 @TODO: Add: Solr synonyms
+@TODO: Add: sitemap_generator
 
 #### FIGS
 
