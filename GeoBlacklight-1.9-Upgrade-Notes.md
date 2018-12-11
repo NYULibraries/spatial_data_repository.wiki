@@ -77,12 +77,12 @@ Error / Could not find table ‘users'
 
 ### Potential: Features to debug / add
 
-@TODO: key not found “nyu_addl_format_sm” (local Solr/GBL customization)
-@TODO: Git: shall we git flow repo?
-@TODO: Add: Empty/Blank search to “browse” collection
-@TODO: Add: Leaflet fullscreen toggle
-@TODO: Add: Solr synonyms
-@TODO: Add: sitemap_generator
+* @TODO: key not found “nyu_addl_format_sm” (local Solr/GBL customization)
+* @TODO: Git: shall we git flow repo?
+* @TODO: Add: Empty/Blank search to “browse” collection
+* @TODO: Add: Leaflet fullscreen toggle
+* @TODO: Add: Solr synonyms
+* @TODO: Add: sitemap_generator
 
 #### FIGS
 
